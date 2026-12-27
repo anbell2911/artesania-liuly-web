@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Libro de Reclamaciones | Artesanía Liuly</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">Artesanía Liuly</a>
+      <nav class="nav">
+        <a href="index.html">← Volver al inicio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section container form-container">
+    <h1>Libro de Reclamaciones Virtual</h1>
+    <p class="subtexto">
+      Razón social / Nombre comercial: <strong>Artesanía Liuly</strong> · Lima, Perú.<br />
+      Conforme a lo establecido en el Código de Protección y Defensa del Consumidor.
+    </p>
+
+    <form id="form-reclamo" class="formulario">
+      <h3>1. Identificación del consumidor</h3>
+      <label>
+        Nombre completo *
+        <input type="text" name="nombre" required placeholder="Nombres y apellidos" />
+      </label>
+
+      <div class="form-row">
+        <label>
+          Tipo de documento *
+          <select name="tipoDocumento" required>
+            <option value="DNI">DNI</option>
+            <option value="CE">Carné de Extranjería</option>
+            <option value="RUC">RUC</option>
+          </select>
+        </label>
+        <label>
+          Número de documento *
+          <input type="text" name="numeroDocumento" required placeholder="Ej. 71234567" />
+        </label>
+      </div>
+
+      <div class="form-row">
+        <label>
+          Teléfono *
+          <input type="tel" name="telefono" required placeholder="Ej. 999 888 777" />
+        </label>
+        <label>
+          Correo electrónico *
+          <input type="email" name="correo" required placeholder="tu@correo.com" />
+        </label>
+      </div>
+
+      <label>
+        Dirección / Distrito *
+        <input type="text" name="direccion" required placeholder="Dirección completa" />
+      </label>
+
+      <h3>2. Identificación del bien contratado</h3>
+      <div class="form-row">
+        <label>
+          Tipo de bien *
+          <select name="tipoBien" required>
+            <option value="Producto">Producto</option>
+            <option value="Servicio">Servicio</option>
+          </select>
+        </label>
+        <label>
+          Monto reclamado (S/)
+          <input type="number" name="monto" step="0.01" min="0" placeholder="0.00" />
+        </label>
+      </div>
+
+      <label>
+        Descripción del producto o servicio *
+        <input type="text" name="descripcionBien" required placeholder="Ej. Pedido de artesanía..." />
+      </label>
+
+      <h3>3. Detalle de la reclamación</h3>
+      <label>
+        Tipo *
+        <select name="tipoIncidencia" required>
+          <option value="Reclamo">Reclamo (disconformidad relacionada al producto o servicio)</option>
+          <option value="Queja">Queja (malestar respecto a la atención al público)</option>
+        </select>
+      </label>
+
+      <label>
+        Detalle *
+        <textarea name="detalle" rows="4" required placeholder="Describe lo ocurrido..."></textarea>
+      </label>
+
+      <label>
+        Pedido del consumidor *
+        <textarea name="pedidoConsumidor" rows="3" required placeholder="¿Qué solución solicitas?"></textarea>
+      </label>
+
+      <button type="submit" class="btn btn-primary btn-full">Registrar hoja de reclamación</button>
+      <p id="estado-reclamo" class="estado-msg" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

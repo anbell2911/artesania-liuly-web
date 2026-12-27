@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Artesanía Liuly | Taller Artesanal</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">Artesanía Liuly</a>
+      <nav class="nav">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#pedidos">Hacer pedido</a>
+        <a href="reclamos.html">Libro de Reclamaciones</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Artesanía hecha a mano con acabado de taller</h1>
+        <p>Piezas personalizadas y pedidos por mayor o menor desde Lima, Perú.</p>
+        <div class="hero-actions">
+          <a href="#catalogo" class="btn btn-primary">Ver catálogo</a>
+          <a href="#pedidos" class="btn btn-outline">Cotizar pedido</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalogo" class="section container">
+      <h2>Nuestros Productos</h2>
+      <div class="grid-productos">
+        <article class="card">
+          <div class="card-img-placeholder">Foto 1 (img/producto1.jpg)</div>
+          <!-- Cuando tengas tus fotos, reemplaza el div de arriba por:
+          <img src="img/producto1.jpg" alt="Producto 1" class="card-img" /> -->
+          <div class="card-body">
+            <h3>Producto Artesanal 1</h3>
+            <p>Descripción breve del material, medidas o personalización.</p>
+            <span class="precio">S/ 45.00</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img-placeholder">Foto 2 (img/producto2.jpg)</div>
+          <div class="card-body">
+            <h3>Producto Artesanal 2</h3>
+            <p>Ideal para regalo o pedido corporativo por lote.</p>
+            <span class="precio">S/ 65.00</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img-placeholder">Foto 3 (img/producto3.jpg)</div>
+          <div class="card-body">
+            <h3>Producto Artesanal 3</h3>
+            <p>Elaboración cuidada en nuestro taller con entrega coordinada.</p>
+            <span class="precio">S/ 80.00</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="pedidos" class="section section-alt">
+      <div class="container form-container">
+        <h2>Solicitar Pedido o Cotización</h2>
+        <p class="subtexto">Déjanos tus datos y te respondemos por correo o WhatsApp.</p>
+
+        <form id="form-pedido" class="formulario">
+          <label>
+            Nombre completo *
+            <input type="text" name="nombre" required placeholder="Ej. Juan Pérez" />
+          </label>
+
+          <div class="form-row">
+            <label>
+              WhatsApp / Teléfono *
+              <input type="tel" name="telefono" required placeholder="Ej. 999 888 777" />
+            </label>
+            <label>
+              Correo electrónico *
+              <input type="email" name="correo" required placeholder="tu@correo.com" />
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              Producto de interés *
+              <select name="producto" required>
+                <option value="">Selecciona una opción</option>
+                <option value="Producto Artesanal 1">Producto Artesanal 1</option>
+                <option value="Producto Artesanal 2">Producto Artesanal 2</option>
+                <option value="Producto Artesanal 3">Producto Artesanal 3</option>
+                <option value="Pedido personalizado">Pedido personalizado</option>
+              </select>
+            </label>
+            <label>
+              Cantidad *
+              <input type="number" name="cantidad" min="1" value="1" required />
+            </label>
+          </div>
+
+          <label>
+            Detalles del pedido *
+            <textarea name="detalle" rows="4" required placeholder="Indica colores, medidas, fecha deseada o distrito de entrega..."></textarea>
+          </label>
+
+          <button type="submit" class="btn btn-primary btn-full">Enviar pedido</button>
+          <p id="estado-pedido" class="estado-msg" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <div>
+        <strong>Artesanía Liuly</strong>
+        <p>Lima, Perú · contacto@tudominio.com · pedidos@tudominio.com</p>
+      </div>
+      <a href="reclamos.html" class="link-reclamos">📖 Libro de Reclamaciones</a>
+    </div>
+  </footer>
+
+  <!-- Reemplaza 51999999999 por tu número real (51 + 9 dígitos) -->
+  <a
+    href="https://wa.me/51999999999?text=Hola%20Artesan%C3%ADa%20Liuly%2C%20quisiera%20hacer%20una%20consulta"
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Escribir por WhatsApp"
+  >
+    WhatsApp
+  </a>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
